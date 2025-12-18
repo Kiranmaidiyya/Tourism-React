@@ -1,0 +1,1202 @@
+[
+  {
+    "slug": "italy",
+    "title": "Italy",
+    "description": "Experience the history, art, and cuisine of Rome, Venice, and Florence. Walk through the Colosseum, ride a gondola in Venice, and taste the world's best pasta.",
+    "file": "Italy.html",
+    "basePrice": 150000,
+    "image": "/assets/places/italy_main.jpg",
+    "placesToVisit": [
+      {
+        "title": "Colosseum",
+        "image": "/assets/places/italy_colosseum.jpg",
+        "duration": "4 hours",
+        "location": "Rome, Italy",
+        "rating": 4.8,
+        "reviews": 12500,
+        "price": 2500,
+        "tags": [
+          "Guided Tour",
+          "Skip the Line"
+        ]
+      },
+      {
+        "title": "Venice Canals",
+        "image": "/assets/places/italy_venice_canals.jpg",
+        "duration": "2 hours",
+        "location": "Venice, Italy",
+        "rating": 4.7,
+        "reviews": 8900,
+        "price": 8000,
+        "tags": [
+          "Romantic",
+          "Gondola Ride"
+        ]
+      },
+      {
+        "title": "Florence Duomo",
+        "image": "https://images.unsplash.com/photo-1543429258-132caea529b2?auto=format&fit=crop&w=300&q=80",
+        "duration": "3 hours",
+        "location": "Florence, Italy",
+        "rating": 4.9,
+        "reviews": 6500,
+        "price": 3000,
+        "tags": [
+          "History",
+          "Architecture"
+        ]
+      },
+      {
+        "title": "Amalfi Coast",
+        "image": "https://images.unsplash.com/photo-1533907372274-12948c26f7ee?auto=format&fit=crop&w=300&q=80",
+        "duration": "1 day",
+        "location": "Amalfi, Italy",
+        "rating": 4.8,
+        "reviews": 4200,
+        "price": 12000,
+        "tags": [
+          "scenic",
+          "coastal"
+        ]
+      },
+      {
+        "title": "Pompeii Ruins",
+        "image": "/assets/places/italy_pompeii_ruins.jpg",
+        "duration": "4 hours",
+        "location": "Pompeii, Italy",
+        "rating": 4.6,
+        "reviews": 5600,
+        "price": 4500,
+        "tags": [
+          "History",
+          "Archaeology"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "japan",
+    "title": "Japan",
+    "description": "Discover the perfect blend of tradition and futurism. Visit ancient temples in Kyoto, bustling neon streets in Tokyo, and the majestic Mount Fuji.",
+    "file": "japan.html",
+    "basePrice": 200000,
+    "image": "https://images.pexels.com/photos/356830/pexels-photo-356830.jpeg",
+    "placesToVisit": [
+      {
+        "title": "Kyoto Temples",
+        "image": "/assets/places/japan_kyoto_temples.jpg",
+        "duration": "1 day",
+        "location": "Kyoto, Japan",
+        "rating": 4.9,
+        "reviews": 3200,
+        "price": 5000,
+        "tags": [
+          "Culture",
+          "History"
+        ]
+      },
+      {
+        "title": "Tokyo Tower",
+        "image": "/assets/places/japan_tokyo_tower.jpg",
+        "duration": "2 hours",
+        "location": "Tokyo, Japan",
+        "rating": 4.5,
+        "reviews": 8000,
+        "price": 2000,
+        "tags": [
+          "City View",
+          "Landmark"
+        ]
+      },
+      {
+        "title": "Mount Fuji",
+        "image": "https://d36tnp772eyphs.cloudfront.net/blogs/1/2018/08/Mount-Fuji.jpg",
+        "duration": "1 day",
+        "location": "Honshu, Japan",
+        "rating": 4.8,
+        "reviews": 9000,
+        "price": 10000,
+        "tags": [
+          "Nature",
+          "Hiking"
+        ]
+      },
+      {
+        "title": "Osaka Castle",
+        "image": "https://osakacastle.org/wp-content/uploads/2025/01/Osaka-Castle-Spring-2.jpg",
+        "duration": "3 hours",
+        "location": "Osaka, Japan",
+        "rating": 4.6,
+        "reviews": 4500,
+        "price": 1500,
+        "tags": [
+          "History",
+          "Architecture"
+        ]
+      },
+      {
+        "title": "Nara Park",
+        "image": "/assets/places/japan_nara_park.jpg",
+        "duration": "4 hours",
+        "location": "Nara, Japan",
+        "rating": 4.7,
+        "reviews": 5200,
+        "price": 0,
+        "tags": [
+          "Wildlife",
+          "Nature"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "france",
+    "title": "France",
+    "description": "Romance, fashion, and food await in Paris and the French Riviera. See the Eiffel Tower, visit the Louvre, and enjoy a croissant by the Seine.",
+    "file": "france.html",
+    "basePrice": 140000,
+    "image": "https://images.pexels.com/photos/338515/pexels-photo-338515.jpeg",
+    "placesToVisit": [
+      {
+        "title": "Eiffel Tower",
+        "image": "https://exploringrworld.com/wp-content/uploads/2020/02/IMG_5240-2.jpg",
+        "duration": "3 hours",
+        "location": "Paris, France",
+        "rating": 4.8,
+        "reviews": 25000,
+        "price": 3500,
+        "tags": [
+          "Iconic",
+          "City View"
+        ]
+      },
+      {
+        "title": "Louvre Museum",
+        "image": "https://www.theartlifegallery.com/blog/wp-content/uploads/2023/08/Image-01-1.jpg",
+        "duration": "4 hours",
+        "location": "Paris, France",
+        "rating": 4.7,
+        "reviews": 18000,
+        "price": 2000,
+        "tags": [
+          "Art",
+          "Museum"
+        ]
+      },
+      {
+        "title": "Palace of Versailles",
+        "image": "https://familyhotelfinder.com/wp-content/uploads/Paris-Palace-of-Versailles1-SH...jpg",
+        "duration": "5 hours",
+        "location": "Versailles, France",
+        "rating": 4.6,
+        "reviews": 9000,
+        "price": 2500,
+        "tags": [
+          "History",
+          "Architecture"
+        ]
+      },
+      {
+        "title": "French Riviera",
+        "image": "https://travelfrancebucketlist.com/wp-content/uploads/2019/06/Menton-French-Riviera-1024x683.jpg",
+        "duration": "2 days",
+        "location": "Nice, France",
+        "rating": 4.7,
+        "reviews": 5000,
+        "price": 15000,
+        "tags": [
+          "Beach",
+          "Luxury"
+        ]
+      },
+      {
+        "title": "Mont Saint-Michel",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Mont-Saint-Michel_vu_du_ciel.jpg/1200px-Mont-Saint-Michel_vu_du_ciel.jpg",
+        "duration": "1 day",
+        "location": "Normandy, France",
+        "rating": 4.8,
+        "reviews": 7500,
+        "price": 4000,
+        "tags": [
+          "History",
+          "Scenic"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "australia",
+    "title": "Australia",
+    "description": "From the Outback to the Great Barrier Reef. Explore the Sydney Opera House, bond with kangaroos, and surf on the Gold Coast.",
+    "file": "australia.html",
+    "basePrice": 180000,
+    "image": "https://images.pexels.com/photos/2193300/pexels-photo-2193300.jpeg",
+    "placesToVisit": [
+      {
+        "title": "Sydney Opera House",
+        "image": "https://ychef.files.bbci.co.uk/1280x720/p0gp95cq.jpg",
+        "duration": "2 hours",
+        "location": "Sydney, Australia",
+        "rating": 4.9,
+        "reviews": 12000,
+        "price": 3000,
+        "tags": [
+          "Iconic",
+          "Architecture"
+        ]
+      },
+      {
+        "title": "Great Barrier Reef",
+        "image": "https://greatbarrierreefliveaboards.com/files/2013/11/great-barrier-reef-coral-turtles-1.jpg",
+        "duration": "1 day",
+        "location": "Queensland, Australia",
+        "rating": 4.8,
+        "reviews": 8500,
+        "price": 15000,
+        "tags": [
+          "Nature",
+          "Diving"
+        ]
+      },
+      {
+        "title": "Uluru",
+        "image": "/assets/places/australia_uluru.jpg",
+        "duration": "1 day",
+        "location": "Northern Territory, Australia",
+        "rating": 4.7,
+        "reviews": 4000,
+        "price": 5000,
+        "tags": [
+          "Nature",
+          "Culture"
+        ]
+      },
+      {
+        "title": "Bondi Beach",
+        "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1c/ae/7e/12/memories-of-bondi-sydney.jpg?w=900&h=500&s=1&cx=1097&cy=594&chk=v1_d7722c0cf99f9c5f0949",
+        "duration": "4 hours",
+        "location": "Sydney, Australia",
+        "rating": 4.6,
+        "reviews": 9000,
+        "price": 0,
+        "tags": [
+          "Beach",
+          "Surfing"
+        ]
+      },
+      {
+        "title": "Melbourne CBD",
+        "image": "https://fareast.net.au/wp-content/uploads/2025/03/Melbourne-Outlook-2025-2048x1024.jpg",
+        "duration": "1 day",
+        "location": "Melbourne, Australia",
+        "rating": 4.7,
+        "reviews": 6000,
+        "price": 2000,
+        "tags": [
+          "City",
+          "Culture"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "egypt",
+    "title": "Egypt",
+    "description": "Walk among the Pharaohs in Giza and Luxor. The Great Pyramids and the Sphinx are timeless wonders you must see.",
+    "file": "egypt.html",
+    "basePrice": 120000,
+    "image": "https://images.pexels.com/photos/71241/pexels-photo-71241.jpeg",
+    "placesToVisit": [
+      {
+        "title": "Pyramids of Giza",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg",
+        "duration": "4 hours",
+        "location": "Giza, Egypt",
+        "rating": 4.9,
+        "reviews": 15000,
+        "price": 2000,
+        "tags": [
+          "History",
+          "Waitomo"
+        ]
+      },
+      {
+        "title": "Great Sphinx",
+        "image": "https://cdn.britannica.com/06/9306-050-1816909E/Great-Sphinx-dynasty-Giza.jpg",
+        "duration": "1 hour",
+        "location": "Giza, Egypt",
+        "rating": 4.7,
+        "reviews": 10000,
+        "price": 1000,
+        "tags": [
+          "History",
+          "Architecture"
+        ]
+      },
+      {
+        "title": "Luxor Temple",
+        "image": "https://egyptra.pro/uploads/photo_library/photo_68406dd0e2759.webp",
+        "duration": "3 hours",
+        "location": "Luxor, Egypt",
+        "rating": 4.8,
+        "reviews": 7000,
+        "price": 1500,
+        "tags": [
+          "History",
+          "Temple"
+        ]
+      },
+      {
+        "title": "Valley of the Kings",
+        "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/30/1a/9f/6c/valley-og-the-kings.jpg?w=900&h=500&s=1",
+        "duration": "4 hours",
+        "location": "Luxor, Egypt",
+        "rating": 4.8,
+        "reviews": 6500,
+        "price": 2500,
+        "tags": [
+          "History",
+          "Archaeology"
+        ]
+      },
+      {
+        "title": "Nile River Cruise",
+        "image": "https://www.egypttoursportal.com/images/2024/04/5-Days-Hidden-Treasures-Nile-Cruise-for-Returning-Visitors-Egypt-Tours-Portal.jpg",
+        "duration": "2 hours",
+        "location": "Cairo/Luxor, Egypt",
+        "rating": 4.6,
+        "reviews": 4000,
+        "price": 4000,
+        "tags": [
+          "Cruise",
+          "Scenic"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "brazil",
+    "title": "Brazil",
+    "description": "Vibrant culture, samba, and the Amazon rainforest. Visit Christ the Redeemer and relax on Copacabana beach.",
+    "file": "brazil.html",
+    "basePrice": 160000,
+    "image": "https://acko-cms.s3.ap-south-1.amazonaws.com/large_tourist_places_in_brazil_b9761848ed.png",
+    "placesToVisit": [
+      {
+        "title": "Christ the Redeemer",
+        "image": "https://images.goway.com/production/styles/hero_s1_2xl/s3/hero/iStock-458615673_1.jpg.webp?VersionId=sX9xiAiPRB0L9qeqZ14Fzc8bgvdY23qo&itok=uAPm151w",
+        "duration": "3 hours",
+        "location": "Rio de Janeiro, Brazil",
+        "rating": 4.9,
+        "reviews": 20000,
+        "price": 3000,
+        "tags": [
+          "Landmark",
+          "View"
+        ]
+      },
+      {
+        "title": "Copacabana Beach",
+        "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/18/57/8a/96/copacabana.jpg?w=900&h=500&s=1",
+        "duration": "1 day",
+        "location": "Rio de Janeiro, Brazil",
+        "rating": 4.6,
+        "reviews": 12000,
+        "price": 0,
+        "tags": [
+          "Beach",
+          "Relax"
+        ]
+      },
+      {
+        "title": "Sugarloaf Mountain",
+        "image": "/assets/places/brazil_sugarloaf_mountain.jpg",
+        "duration": "4 hours",
+        "location": "Rio de Janeiro, Brazil",
+        "rating": 4.8,
+        "reviews": 9500,
+        "price": 2500,
+        "tags": [
+          "Nature",
+          "View"
+        ]
+      },
+      {
+        "title": "Iguazu Falls",
+        "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2e/ed/a5/17/foz-do-iguacu.jpg?w=900&h=500&s=1",
+        "duration": "1 day",
+        "location": "Paraná, Brazil",
+        "rating": 4.9,
+        "reviews": 8000,
+        "price": 4000,
+        "tags": [
+          "Nature",
+          "Waterfall"
+        ]
+      },
+      {
+        "title": "Amazon Rainforest",
+        "image": "https://images.nationalgeographic.org/image/upload/v1638890315/EducationHub/photos/amazon-river-basin.jpg",
+        "duration": "3 days",
+        "location": "Manaus, Brazil",
+        "rating": 4.7,
+        "reviews": 3000,
+        "price": 15000,
+        "tags": [
+          "Nature",
+          "Adventure"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "india",
+    "title": "India (National)",
+    "description": "A land of colors, spices, and spirituality. Marvel at the Taj Mahal and experience the vibrant culture of this diverse nation.",
+    "file": "india.html",
+    "basePrice": 80000,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/India_Gate_on_the_evening_of_77th_Independence_day.jpg",
+    "placesToVisit": [
+      {
+        "title": "Taj Mahal",
+        "image": "/assets/places/india_taj_mahal.jpg",
+        "duration": "3 hours",
+        "location": "Agra, India",
+        "rating": 4.9,
+        "reviews": 30000,
+        "price": 1500,
+        "tags": [
+          "History",
+          "Wonder"
+        ]
+      },
+      {
+        "title": "Jaipur City Palace",
+        "image": "/assets/places/india_jaipur_city_palace.jpg",
+        "duration": "3 hours",
+        "location": "Jaipur, India",
+        "rating": 4.6,
+        "reviews": 8000,
+        "price": 1000,
+        "tags": [
+          "History",
+          "Palace"
+        ]
+      },
+      {
+        "title": "Kerala Backwaters",
+        "image": "/assets/places/india_kerala_backwaters.jpg",
+        "duration": "1 day",
+        "location": "Alleppey, India",
+        "rating": 4.8,
+        "reviews": 5000,
+        "price": 5000,
+        "tags": [
+          "Nature",
+          "Relax"
+        ]
+      },
+      {
+        "title": "Goa Beaches",
+        "image": "/assets/places/india_goa_beaches.jpg",
+        "duration": "3 days",
+        "location": "Goa, India",
+        "rating": 4.7,
+        "reviews": 15000,
+        "price": 0,
+        "tags": [
+          "Beach",
+          "Party"
+        ]
+      },
+      {
+        "title": "Varanasi Ghats",
+        "image": "/assets/places/india_varanasi_ghats.jpg",
+        "duration": "3 hours",
+        "location": "Varanasi, India",
+        "rating": 4.7,
+        "reviews": 6000,
+        "price": 0,
+        "tags": [
+          "Culture",
+          "Spiritual"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "kerala",
+    "title": "Kerala, India",
+    "description": "God's Own Country. Glide through serene backwaters on a houseboat, explore lush tea gardens in Munnar, and relax on pristine beaches.",
+    "file": "india.html",
+    "basePrice": 45000,
+    "image": "/assets/places/kerala_main.jpg",
+    "placesToVisit": [
+      {
+        "title": "Alleppey Houseboats",
+        "image": "/assets/places/kerala_alleppey_houseboats.jpg",
+        "duration": "1 night",
+        "location": "Alleppey, Kerala",
+        "rating": 4.8,
+        "reviews": 3200,
+        "price": 8000,
+        "tags": [
+          "Houseboat",
+          "Backwaters"
+        ]
+      },
+      {
+        "title": "Munnar Tea Gardens",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTjuwWehDjIGi6BibiSrkzi3Q3QC7W0nkxHQ&s",
+        "duration": "1 day",
+        "location": "Munnar, Kerala",
+        "rating": 4.7,
+        "reviews": 2500,
+        "price": 500,
+        "tags": [
+          "Nature",
+          "Tea"
+        ]
+      },
+      {
+        "title": "Fort Kochi",
+        "image": "https://c.ndtvimg.com/2025-03/qi8ql9j_fort-kochi_625x300_23_March_25.jpg?im=FaceCrop,algorithm=dnn,width=1200,height=738",
+        "duration": "4 hours",
+        "location": "Kochi, Kerala",
+        "rating": 4.5,
+        "reviews": 4000,
+        "price": 0,
+        "tags": [
+          "History",
+          "Culture"
+        ]
+      },
+      {
+        "title": "Varkala Cliff",
+        "image": "https://www.theraviz.com/wp-content/uploads/2024/04/Varkala-Cliff-–-The-First-National-Geopark.jpg",
+        "duration": "1 day",
+        "location": "Varkala, Kerala",
+        "rating": 4.8,
+        "reviews": 1800,
+        "price": 0,
+        "tags": [
+          "Beach",
+          "Views"
+        ]
+      },
+      {
+        "title": "Wayanad Wildlife",
+        "image": "https://www.tourmyindia.com/states/kerala/images/Wildlife-Sanctuary-Wayanad-3.jpg",
+        "duration": "6 hours",
+        "location": "Wayanad, Kerala",
+        "rating": 4.6,
+        "reviews": 1500,
+        "price": 2000,
+        "tags": [
+          "Wildlife",
+          "Nature"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "rajasthan",
+    "title": "Rajasthan, India",
+    "description": "The Land of Kings. Experience royal grandeur with majestic forts, opulent palaces, and vibrant desert culture in the heart of India.",
+    "file": "india.html",
+    "basePrice": 50000,
+    "image": "/assets/places/rajasthan_main.jpg",
+    "placesToVisit": [
+      {
+        "title": "Amber Fort",
+        "image": "https://experiencemyindia.com/wp-content/uploads/2024/09/amberr.jpg.webp",
+        "duration": "3 hours",
+        "location": "Jaipur, Rajasthan",
+        "rating": 4.7,
+        "reviews": 9000,
+        "price": 800,
+        "tags": [
+          "History",
+          "Fort"
+        ]
+      },
+      {
+        "title": "City Palace Jaipur",
+        "image": "/assets/places/rajasthan_city_palace_jaipur.jpg",
+        "duration": "3 hours",
+        "location": "Jaipur, Rajasthan",
+        "rating": 4.6,
+        "reviews": 6500,
+        "price": 1000,
+        "tags": [
+          "History",
+          "Architecture"
+        ]
+      },
+      {
+        "title": "Udaipur Lake Palace",
+        "image": "https://www.tourism.rajasthan.gov.in/content/dam/rajasthan-tourism/english/city/explore/221.jpg",
+        "duration": "2 hours",
+        "location": "Udaipur, Rajasthan",
+        "rating": 4.8,
+        "reviews": 5000,
+        "price": 3000,
+        "tags": [
+          "Luxury",
+          "Lake"
+        ]
+      },
+      {
+        "title": "Jaisalmer Fort",
+        "image": "https://cdn.abhibus.com/2024/02/Things-to-Do-in-Jaisalmer.jpg",
+        "duration": "4 hours",
+        "location": "Jaisalmer, Rajasthan",
+        "rating": 4.7,
+        "reviews": 4000,
+        "price": 500,
+        "tags": [
+          "History",
+          "Desert"
+        ]
+      },
+      {
+        "title": "Pushkar Lake",
+        "image": "https://i.pinimg.com/564x/89/96/71/8996714b0aa74e56ff87e205dac6da9f.jpg",
+        "duration": "2 hours",
+        "location": "Pushkar, Rajasthan",
+        "rating": 4.5,
+        "reviews": 3000,
+        "price": 0,
+        "tags": [
+          "Culture",
+          "Spiritual"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "goa",
+    "title": "Goa, India",
+    "description": "Sun, Sand, and Sea. Discover the party capital of India with its stunning coastline, Portuguese heritage, and vibrant nightlife.",
+    "file": "india.html",
+    "basePrice": 40000,
+    "image": "/assets/places/goa_main.jpg",
+    "placesToVisit": [
+      {
+        "title": "Baga Beach",
+        "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/18/3e/36/95/baga-sea-beach.jpg?w=800&h=-1&s=1",
+        "duration": "1 day",
+        "location": "North Goa",
+        "rating": 4.6,
+        "reviews": 10000,
+        "price": 0,
+        "tags": [
+          "Beach",
+          "Party"
+        ]
+      },
+      {
+        "title": "Fort Aguada",
+        "image": "https://assets.serenity.co.uk/37000-37999/37924/720x480.jpg",
+        "duration": "2 hours",
+        "location": "Sinquerim, Goa",
+        "rating": 4.5,
+        "reviews": 6000,
+        "price": 200,
+        "tags": [
+          "History",
+          "View"
+        ]
+      },
+      {
+        "title": "Dudhsagar Falls",
+        "image": "https://images.unsplash.com/photo-1544473244-f6895e679164?auto=format&fit=crop&w=300&q=80",
+        "duration": "5 hours",
+        "location": "Sanguem Taluka, Goa",
+        "rating": 4.7,
+        "reviews": 4500,
+        "price": 1000,
+        "tags": [
+          "Nature",
+          "Water"
+        ]
+      },
+      {
+        "title": "Basilica of Bom Jesus",
+        "image": "/assets/places/goa_basilica_of_bom_jesus.jpg",
+        "duration": "1 hour",
+        "location": "Old Goa",
+        "rating": 4.6,
+        "reviews": 5000,
+        "price": 0,
+        "tags": [
+          "History",
+          "Architecture"
+        ]
+      },
+      {
+        "title": "Anjuna Market",
+        "image": "/assets/places/goa_anjuna_market.jpg",
+        "duration": "3 hours",
+        "location": "Anjuna, Goa",
+        "rating": 4.4,
+        "reviews": 3500,
+        "price": 0,
+        "tags": [
+          "Shopping",
+          "Culture"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "switzerland",
+    "title": "Switzerland",
+    "description": "Breathtaking Alps, pristine lakes, and charming villages. The ultimate destination for nature lovers and ski enthusiasts.",
+    "file": "switzerland.html",
+    "basePrice": 220000,
+    "image": "https://images.pexels.com/photos/417074/pexels-photo-417074.jpeg",
+    "placesToVisit": [
+      {
+        "title": "Matterhorn",
+        "image": "https://th-thumbnailer.cdn-si-edu.com/vEunLFozxVYZg5GEgDsZ6N-aMH8=/fit-in/1600x0/filters:focal(898x449:899x450)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer/9e/fa/9efad142-22d0-481f-9738-49e516b732b1/42-81494958.jpg",
+        "duration": "1 day",
+        "location": "Zermatt, Switzerland",
+        "rating": 4.9,
+        "reviews": 11000,
+        "price": 5000,
+        "tags": [
+          "Nature",
+          "Mountain"
+        ]
+      },
+      {
+        "title": "Lake Geneva",
+        "image": "https://d3dqioy2sca31t.cloudfront.net/Projects/cms/production/000/033/338/slideshow/f0c4ce6dbe7d8d032c3aba54960e37df/slide-switzerland-lake-geneva-chateau-de-chillon.jpg",
+        "duration": "4 hours",
+        "location": "Geneva, Switzerland",
+        "rating": 4.7,
+        "reviews": 8500,
+        "price": 0,
+        "tags": [
+          "Lake",
+          "Scenic"
+        ]
+      },
+      {
+        "title": "Jungfraujoch",
+        "image": "https://www.switzerland-tours.ch/fileadmin/_processed_/b/3/csm_jungfraujoch-top-of-europe-jungfrau-railways_7f05f7c56d.jpg",
+        "duration": "1 day",
+        "location": "Bernese Alps, Switzerland",
+        "rating": 4.8,
+        "reviews": 7000,
+        "price": 12000,
+        "tags": [
+          "Snow",
+          "Mountain"
+        ]
+      },
+      {
+        "title": "Rhine Falls",
+        "image": "https://media1.thrillophilia.com/filestore/fhlr2n7beypxpizy3ugwp0w37qdl_1583570615_fi.jpg",
+        "duration": "2 hours",
+        "location": "Neuhausen, Switzerland",
+        "rating": 4.6,
+        "reviews": 6000,
+        "price": 1000,
+        "tags": [
+          "Nature",
+          "Water"
+        ]
+      },
+      {
+        "title": "Lucerne Chapel Bridge",
+        "image": "https://r.profitroom.pl/hotelmonopolluzern/images/attractions/1720704197.Kappelbrücke.jpg",
+        "duration": "1 hour",
+        "location": "Lucerne, Switzerland",
+        "rating": 4.7,
+        "reviews": 9000,
+        "price": 0,
+        "tags": [
+          "History",
+          "Landmark"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "usa",
+    "title": "USA",
+    "description": "From Times Square to the Grand Canyon. Experience the diversity of the United States with its iconic cities and natural wonders.",
+    "file": "usa.html",
+    "basePrice": 250000,
+    "image": "https://blogassets.airtel.in/wp-content/uploads/2024/11/photo-1508433957232-3107f5fd5995.jpg",
+    "placesToVisit": [
+      {
+        "title": "Statue of Liberty",
+        "image": "https://www.statueoflibertytour.com/wp-content/uploads/2022/02/Statue-of-Liberty-768x1024.jpg",
+        "duration": "3 hours",
+        "location": "New York, USA",
+        "rating": 4.8,
+        "reviews": 22000,
+        "price": 2500,
+        "tags": [
+          "Iconic",
+          "History"
+        ]
+      },
+      {
+        "title": "Grand Canyon",
+        "image": "/assets/places/usa_grand_canyon.jpg",
+        "duration": "1 day",
+        "location": "Arizona, USA",
+        "rating": 4.9,
+        "reviews": 18000,
+        "price": 3000,
+        "tags": [
+          "Nature",
+          "Hiking"
+        ]
+      },
+      {
+        "title": "Yellowstone National Park",
+        "image": "https://ymt-vacations-website.s3.amazonaws.com/uploads/2024/03/shutterstock_125026373-fotor-20240328153331.jpg",
+        "duration": "2 days",
+        "location": "Wyoming, USA",
+        "rating": 4.8,
+        "reviews": 12000,
+        "price": 3500,
+        "tags": [
+          "Nature",
+          "Wildlife"
+        ]
+      },
+      {
+        "title": "Times Square",
+        "image": "https://www.exp1.com/wp-content/uploads/sites/7/2020/06/Times-Square-1-1.jpg",
+        "duration": "2 hours",
+        "location": "New York, USA",
+        "rating": 4.5,
+        "reviews": 25000,
+        "price": 0,
+        "tags": [
+          "City",
+          "Lights"
+        ]
+      },
+      {
+        "title": "Golden Gate Bridge",
+        "image": "/assets/places/usa_golden_gate_bridge.jpg",
+        "duration": "1 hour",
+        "location": "San Francisco, USA",
+        "rating": 4.8,
+        "reviews": 15000,
+        "price": 0,
+        "tags": [
+          "Landmark",
+          "Iconic"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "greece",
+    "title": "Greece",
+    "description": "White-washed buildings, blue domes, and stunning sunsets in Santorini. Dive into the mythology and beauty of the Mediterranean.",
+    "file": "greece.html",
+    "basePrice": 130000,
+    "image": "/assets/places/greece_main.jpg",
+    "placesToVisit": [
+      {
+        "title": "Santorini Sunsets",
+        "image": "/assets/places/greece_santorini_sunsets.jpg",
+        "duration": "3 hours",
+        "location": "Oia, Santorini",
+        "rating": 4.9,
+        "reviews": 14000,
+        "price": 0,
+        "tags": [
+          "Sunset",
+          "Romantic"
+        ]
+      },
+      {
+        "title": "Acropolis of Athens",
+        "image": "/assets/places/greece_acropolis_of_athens.jpg",
+        "duration": "3 hours",
+        "location": "Athens, Greece",
+        "rating": 4.8,
+        "reviews": 20000,
+        "price": 2000,
+        "tags": [
+          "History",
+          "Ruins"
+        ]
+      },
+      {
+        "title": "Mykonos Beaches",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJ5qqwPUP2-Ovo8p4iXbgRnSDxXLc6GF_2eQ&s",
+        "duration": "1 day",
+        "location": "Mykonos, Greece",
+        "rating": 4.7,
+        "reviews": 10000,
+        "price": 0,
+        "tags": [
+          "Beach",
+          "Party"
+        ]
+      },
+      {
+        "title": "Crete Palaces",
+        "image": "https://terraminoika.com/wp-content/uploads/2020/04/knossos.jpg",
+        "duration": "4 hours",
+        "location": "Heraklion, Crete",
+        "rating": 4.6,
+        "reviews": 6000,
+        "price": 1500,
+        "tags": [
+          "History",
+          "Culture"
+        ]
+      },
+      {
+        "title": "Delphi Ruins",
+        "image": "https://res.cloudinary.com/aenetworks/image/upload/c_fill,ar_2,w_3840,h_1920,g_auto/dpr_auto/f_auto/q_auto:eco/v1/gettyimages-501578871-2?_a=BAVAZGID0",
+        "duration": "2 hours",
+        "location": "Phocis, Greece",
+        "rating": 4.7,
+        "reviews": 5000,
+        "price": 1000,
+        "tags": [
+          "History",
+          "Views"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "uk",
+    "title": "United Kingdom",
+    "description": "Discover the charm of London, the mystery of Stonehenge, and the highlands of Scotland. A journey through history and royalty.",
+    "file": "uk.html",
+    "basePrice": 160000,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrEbpPXYiqGL9UO35SbtU5i3ioxHhMvKEYmQ&s",
+    "placesToVisit": [
+      {
+        "title": "London Eye",
+        "image": "/assets/places/uk_london_eye.jpg",
+        "duration": "2 hours",
+        "location": "London, UK",
+        "rating": 4.7,
+        "reviews": 15000,
+        "price": 3000,
+        "tags": [
+          "View",
+          "Landmark"
+        ]
+      },
+      {
+        "title": "Tower Bridge",
+        "image": "/assets/places/uk_tower_bridge.jpg",
+        "duration": "1 hour",
+        "location": "London, UK",
+        "rating": 4.8,
+        "reviews": 12000,
+        "price": 0,
+        "tags": [
+          "History",
+          "Architecture"
+        ]
+      },
+      {
+        "title": "Stonehenge",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXtVwwpnDpd1eKWEc6Ig6OkpzjNGxEpgxRYA&s",
+        "duration": "3 hours",
+        "location": "Wiltshire, UK",
+        "rating": 4.6,
+        "reviews": 9000,
+        "price": 2500,
+        "tags": [
+          "History",
+          "Mystery"
+        ]
+      },
+      {
+        "title": "Edinburgh Castle",
+        "image": "https://cdn-imgix.headout.com/media/images/e87de52c14e5ed44c472de964beb21bf-25331-EdinburghCastle-GuidedwalkingtourwithFastTrackEntry---002.jpg",
+        "duration": "4 hours",
+        "location": "Edinburgh, Scotland",
+        "rating": 4.8,
+        "reviews": 7500,
+        "price": 2000,
+        "tags": [
+          "History",
+          "Fort"
+        ]
+      },
+      {
+        "title": "Buckingham Palace",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Buckingham_Palace_aerial_view_2016.jpg/330px-Buckingham_Palace_aerial_view_2016.jpg",
+        "duration": "2 hours",
+        "location": "London, UK",
+        "rating": 4.7,
+        "reviews": 8000,
+        "price": 3500,
+        "tags": [
+          "Royal",
+          "History"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "mysore",
+    "title": "Mysore, India",
+    "description": "The City of Palaces. Discover the royal heritage, intricate architecture of the Mysore Palace, and the vibrant Dasara festival tradition.",
+    "file": "india.html",
+    "basePrice": 35000,
+    "image": "https://images.lifestyleasia.com/wp-content/uploads/sites/7/2023/07/25152833/Mysore-Palace-FI.jpg",
+    "placesToVisit": [
+      {
+        "title": "Mysore Palace",
+        "image": "https://images.lifestyleasia.com/wp-content/uploads/sites/7/2023/07/25152833/Mysore-Palace-FI.jpg",
+        "duration": "3 hours",
+        "location": "Mysore, Karnataka",
+        "rating": 4.9,
+        "reviews": 25000,
+        "price": 500,
+        "tags": [
+          "History",
+          "Architecture"
+        ]
+      },
+      {
+        "title": "Chamundi Hill",
+        "image": "https://live.staticflickr.com/7481/15840080858_92c25312c3_b.jpg",
+        "duration": "3 hours",
+        "location": "Mysore, Karnataka",
+        "rating": 4.8,
+        "reviews": 12000,
+        "price": 0,
+        "tags": [
+          "Spiritual",
+          "View"
+        ]
+      },
+      {
+        "title": "Brindavan Gardens",
+        "image": "https://www.indiasinvitation.com/wp-content/uploads/2016/09/Brindavan-Garden.jpg",
+        "duration": "4 hours",
+        "location": "Mandya, Karnataka",
+        "rating": 4.6,
+        "reviews": 15000,
+        "price": 100,
+        "tags": [
+          "Nature",
+          "Night View"
+        ]
+      },
+      {
+        "title": "St. Philomena's Cathedral",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/5/54/Beautiful_Exterior_view_of_St._Philomena%E2%80%99s_Cathedral%2C_Mysuru%2C_Karnataka.jpg",
+        "duration": "1 hour",
+        "location": "Mysore, Karnataka",
+        "rating": 4.7,
+        "reviews": 5000,
+        "price": 0,
+        "tags": [
+          "History",
+          "Architecture"
+        ]
+      },
+      {
+        "title": "Mysore Zoo",
+        "image": "https://cdn1.tripoto.com/media/filter/nl/img/2380291/Image/1695129683_mysore_zoo_3072.jpg.webp",
+        "duration": "4 hours",
+        "location": "Mysore, Karnataka",
+        "rating": 4.7,
+        "reviews": 18000,
+        "price": 250,
+        "tags": [
+          "Wildlife",
+          "Family"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "hyderabad",
+    "title": "Hyderabad, India",
+    "description": "The City of Pearls. Experience the perfect blend of history and modernity. Visit the iconic Charminar, historic Golconda Fort, and enjoy world-famous Hyderabadi Biryani.",
+    "file": "india.html",
+    "basePrice": 40000,
+    "image": "https://www.fundayoption.com/wp-content/uploads/2024/03/Char-minar-Hyderabad-e1749204719825.jpeg",
+    "placesToVisit": [
+      {
+        "title": "Charminar",
+        "image": "https://www.fundayoption.com/wp-content/uploads/2024/03/Char-minar-Hyderabad-e1749204719825.jpeg",
+        "duration": "1 hour",
+        "location": "Hyderabad, Telangana",
+        "rating": 4.6,
+        "reviews": 22000,
+        "price": 200,
+        "tags": [
+          "History",
+          "Landmark"
+        ]
+      },
+      {
+        "title": "Golconda Fort",
+        "image": "https://s7ap1.scene7.com/is/image/incredibleindia/golconda-fort-hyderabad-secunderabad-telangana-1-musthead-hero?qlt=82&ts=1742170130583",
+        "duration": "4 hours",
+        "location": "Hyderabad, Telangana",
+        "rating": 4.7,
+        "reviews": 15000,
+        "price": 300,
+        "tags": [
+          "History",
+          "Fort"
+        ]
+      },
+      {
+        "title": "Ramoji Film City",
+        "image": "https://www.hyderabadtourism.travel/images/v3/1440x960/ramoji-film-city-1440x960.jpg",
+        "duration": "1 day",
+        "location": "Hyderabad, Telangana",
+        "rating": 4.5,
+        "reviews": 30000,
+        "price": 1500,
+        "tags": [
+          "Entertainment",
+          "Movies"
+        ]
+      },
+      {
+        "title": "Hussain Sagar Lake",
+        "image": "https://assets-news.housing.com/news/wp-content/uploads/2024/04/24030036/Hussain-Sagar-Lake-Hyderabad-Location-timings-attractions-f-686x400.jpg",
+        "duration": "2 hours",
+        "location": "Hyderabad, Telangana",
+        "rating": 4.4,
+        "reviews": 12000,
+        "price": 0,
+        "tags": [
+          "Lake",
+          "Relax"
+        ]
+      },
+      {
+        "title": "Salar Jung Museum",
+        "image": "https://i0.wp.com/weekendyaari.in/wp-content/uploads/2024/11/Salarjung-Museum-hyd.webp?fit=1500%2C1000&ssl=1",
+        "duration": "3 hours",
+        "location": "Hyderabad, Telangana",
+        "rating": 4.7,
+        "reviews": 10000,
+        "price": 100,
+        "tags": [
+          "History",
+          "Art"
+        ]
+      }
+    ]
+  }
+]

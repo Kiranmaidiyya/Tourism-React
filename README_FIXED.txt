@@ -1,0 +1,1 @@
+Restructured into professional layout: components/, pages/, updated App imports. Run npm install && npm run dev
