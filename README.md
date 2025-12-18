@@ -40,8 +40,9 @@ https://docs.google.com/document/d/1N67vlx5cfVhibxz-AN71VSaTIeX7JqTD/edit?usp=dr
 # Video and Demo Link
 
 Demo Link: https://drive.google.com/file/d/1zcMEKbuDHQ22yJ2biRNH3M6mCHrznEbs/view?usp=drive_link
+
 Code Link: https://drive.google.com/file/d/1iV_QLyF1HHxkfoyJZm6kWhFwblI0AJr9/view?usp=drive_link
 
 
 
-JSON / Local Storage / API – Data handling (CRUD operations)
+
